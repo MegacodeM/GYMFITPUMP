@@ -1,0 +1,32 @@
+# PHP
+vendor/
+composer.phar
+composer.lock
+
+# Environment
+.env
+.env.local
+
+# Cache and logs
+*.log
+cache/
+temp/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Images uploaded by users (optional, remove if you want to track them)
+public/img/socios/*
+!public/img/socios/.gitkeep
+
+# QR Code cache
+app/lib/phpqrcode/cache/*
+!app/lib/phpqrcode/cache/.gitkeep
